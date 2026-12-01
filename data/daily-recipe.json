@@ -1,1 +1,27 @@
-{"date":"2026-11-30","fruit":"Fruta da estação em novembro no noroeste dos EUA: peras, maçãs, caquis, romãs, clementinas e arandos. Os caquis Fuyu estão no auge agora, doces como mel: comer frescos e firmes como uma maçã, fatiados numa salada ou ao lanche. As clementinas chegam doces e baratas, perfeitas para um sumo rápido ou para levar na lancheira.","ingredients":["2 chávenas de iogurte grego natural sem gordura (plain non-fat Greek yogurt), cerca de 400 g","1 chávena de sementes de romã (pomegranate seeds), de 1 romã média","4 colheres de sopa de granola com pouco açúcar (low-sugar granola)","2 colheres de sopa de amêndoas laminadas (sliced almonds)","2 colheres de chá de sementes de chia (chia seeds)","1 colher de chá de mel (honey), opcional","1 pitada de canela (cinnamon)"],"mealSlot":"breakfast","pairing":"sumo fresco de clementina","servings":2,"sourceUrl":"https://www.tuasaude.com/en/pomegranate/","steps":"1. Cortar a romã ao meio e bater com uma colher de pau sobre uma taça para soltar as sementes, retirando as partes brancas. 2. Dividir o iogurte grego por duas taças. 3. Cobrir cada taça com metade das sementes de romã, a granola, as amêndoas laminadas e as sementes de chia. 4. Regar com o mel e polvilhar com a canela. Servir de imediato, para a granola ficar crocante.","substitutions":"Se não houver romã fresca, usar 1 chávena de mirtilos ou de framboesas frescas. A granola pode trocar-se por aveia em flocos tostada com um fio de mel.","title":"Taça de iogurte grego com romã, granola e amêndoas","why":"O iogurte grego dá cerca de 15 a 17 g de proteína por chávena, mais cálcio, e a romã junta vitamina C e antioxidantes como a punicalagina; meia romã conta como uma porção de fruta, segundo o Tua Saúde. A chia e a granola dão fibra e ómega-3. Pronto em 10 minutos, sem fogão."}
+{
+  "date": "2026-12-01",
+  "title": "Pimentões recheados com quinoa, feijão preto, milho e queijo",
+  "mealSlot": "dinner",
+  "pairing": "Salada verde com abacate, tomate cereja e vinagrete de lima",
+  "servings": 2,
+  "why": "O feijão preto é rico em fibra (8,7 g por cada 100 g cozido) e proteína vegetal, ajuda a baixar o colesterol LDL e a controlar o açúcar no sangue; a quinoa traz proteína completa e ferro, e o pimentão é rico em vitamina C. A Tua Saúde recomenda 3 colheres de sopa de leguminosas por dia.",
+  "ingredients": [
+    "2 pimentões grandes (bell peppers), de qualquer cor",
+    "3/4 chávena de quinoa (quinoa), bem lavada",
+    "1 chávena de feijão preto cozido (black beans), de lata, escorrido e lavado",
+    "1/2 chávena de milho (corn), congelado ou de lata",
+    "1/2 cebola roxa (red onion), picada",
+    "2 dentes de alho fresco (fresh garlic), picados",
+    "1 colher de chá de cominho em pó (ground cumin)",
+    "1/2 colher de chá de páprica (paprika)",
+    "1 colher de sopa de azeite (olive oil)",
+    "Sumo de 1 lima (lime)",
+    "2 colheres de sopa de coentros frescos (fresh cilantro), picados",
+    "1/2 chávena de queijo cheddar ralado (shredded cheddar cheese)",
+    "Sal (salt) e pimenta-do-reino (black pepper) a gosto"
+  ],
+  "steps": "Aquece o forno a 200 graus C. Coze a quinoa em 1 chávena e meia de água com uma pitada de sal, cerca de 15 minutos, até ficar macia, e reserva. Corta o topo dos pimentões, retira as sementes e as membranas, e coloca-os de pé num tabuleiro. Aquece o azeite numa frigideira, refoga a cebola roxa e o alho 3 minutos, junta o cominho e a páprica e mexe 30 segundos. Mistura numa tigela a quinoa cozida, o feijão preto, o milho, o refogado, o sumo de lima e os coentros, e tempera com sal e pimenta. Recheia os pimentões com a mistura, cobre com o queijo cheddar e leva ao forno 20 a 25 minutos, até o pimentão ficar macio e o queijo dourado. Serve quente.",
+  "substitutions": "O queijo cheddar pode ser trocado por queijo feta esfarelado ou mozzarella ralada. O milho congelado pode ser trocado por milho de lata escorrido. A quinoa pode ser trocada por arroz integral cozido.",
+  "sourceUrl": "https://www.tuasaude.com/en/black-beans-nutrition/",
+  "fruit": "Fruta da estação em dezembro em Washington: maçãs e peras de armazenamento, cranberries e clementinas. Come uma maçã assada com canela como lanche da tarde ou sobremesa rápida. Estão no auge de sabor e com melhor preço agora, e são boas fontes de fibra e vitamina C para o inverno."
+}
