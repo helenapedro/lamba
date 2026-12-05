@@ -1,1 +1,28 @@
-{"date":"2026-12-04","fruit":"Fruta da estação em dezembro: as clementinas estão no auge, doces e baratas, e as peras Anjou e Bosc do Noroeste Pacífico estão no seu melhor. Os caquis Fuyu também estão na época, firmes e doces como uma maçã. Uma ideia rápida: gomos de clementina com iogurte grego e mel ao lanche, ou caqui Fuyu fatiado numa salada. É a melhor altura do ano para os comprar, com pico de sabor e melhor preço.","ingredients":["2 fatias grossas de abacaxi fresco (fresh pineapple), cerca de 300 g","2 chávenas de rúcula (arugula)","60 g de queijo feta (feta cheese), esfarelado","2 colheres de sopa de nozes (walnuts), picadas","1 colher de sopa de azeite (olive oil)","1 colher de sopa de mel (honey)","1 lima (lime), só o sumo","Sal (salt) e pimenta-do-reino (black pepper) a gosto"],"mealSlot":"side","pairing":"Bacalhau fresco assado com tomate cereja e limão","servings":2,"sourceUrl":"https://www.tuasaude.com/en/pineapple-benefits/","steps":"Aquece uma frigideira ou grelhador em lume médio-alto e grelha as fatias de abacaxi 2 a 3 minutos de cada lado, até ficarem douradas com marcas de grelha. Retira e corta em pedaços. Numa tigela pequena, mistura o azeite, o mel, o sumo de lima, sal e pimenta, até o mel dissolver. Numa saladeira, põe a rúcula e rega com o molho. Por cima, distribui o abacaxi grelhado, o feta esfarelado e as nozes picadas. Serve logo, como acompanhamento do jantar.","substitutions":"As nozes podem ser trocadas por nozes pecan ou amêndoas laminadas. O feta pode ser trocado por queijo de cabra. A lima pode ser trocada por limão.","title":"Salada de abacaxi grelhado com rúcula, feta e nozes","why":"O abacaxi grelhado fica doce e caramelizado e traz vitamina C, cerca de 47,8 mg por 100 g, fibra e bromelaína, uma enzima com ação anti-inflamatória, segundo a Tua Saúde. A rúcula junta folato e vitamina K, as nozes trazem ómega-3 e gorduras boas, e o feta dá cálcio e proteína. A recomendação geral é de 2 a 3 porções de fruta por dia, cerca de 160 a 240 g."}
+{
+  "date": "2026-12-05",
+  "title": "Ensopado de frango com feijão branco, couve e tomate",
+  "mealSlot": "lunch",
+  "pairing": "Pão integral torrado com azeite e alho",
+  "servings": 2,
+  "why": "O frango e o feijão branco juntos dão cerca de 30 g de proteína por porção e muita fibra, que ajuda na saciedade. A couve traz ferro, cálcio e vitaminas A, C e K. Segundo a Tua Saúde, a couve é rica em vitamina A, vitamina C, fibra, potássio, cálcio e ferro, e a quantidade recomendada é 90 g por dia.",
+  "ingredients": [
+    "300 g de peito de frango sem pele (skinless chicken breast), em cubos",
+    "1 lata (400 g) de feijão branco (white beans), escorrido e lavado",
+    "2 chávenas de couve (kale) picada, sem os talos",
+    "2 tomates médios (tomatoes), em cubos",
+    "1 cebola pequena (onion), picada",
+    "2 dentes de alho (garlic), picados",
+    "1 cenoura média (carrot), em meias-luas",
+    "1 chávena de caldo de legumes (vegetable broth) com pouco sal",
+    "2 colheres de sopa de azeite (olive oil)",
+    "1 colher de chá de páprica fumada (smoked paprika)",
+    "1/2 colher de chá de orégãos secos (dried oregano)",
+    "Sal e pimenta-do-reino (salt and black pepper) a gosto",
+    "Sumo de 1/2 limão (lemon)",
+    "2 colheres de sopa de salsa fresca (fresh parsley) picada, para servir"
+  ],
+  "steps": "Aquece o azeite numa panela em lume médio e refoga a cebola e a cenoura 3 a 4 minutos. Junta o alho, a páprica fumada e os orégãos e cozinha 1 minuto. Adiciona os cubos de frango, tempera com sal e pimenta e doura 5 minutos. Junta o tomate e o caldo de legumes, deixa ferver, baixa o lume, tapa e cozinha 15 minutos. Acrescenta o feijão branco e a couve e cozinha mais 5 minutos, até a couve ficar tenra. Termina com o sumo de limão e a salsa fresca e serve quente.",
+  "substitutions": "O feijão branco pode ser trocado por grão-de-bico ou feijão cannellini; a couve por espinafre ou couve-galega; o peito de frango por coxas de frango sem osso.",
+  "sourceUrl": "https://www.tuasaude.com/en/kale-benefits/",
+  "fruit": "Fruta da estação em dezembro: clementinas, peras Anjou e Bosc, caquis Fuyu e romãs estão no auge no noroeste dos EUA. Uma ideia rápida: gomos de clementina com iogurte grego e um fio de mel ao lanche. Estão no melhor sabor e com melhor preço agora, no pico da colheita de citrinos de inverno."
+}
