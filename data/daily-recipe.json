@@ -1,1 +1,27 @@
-{"date":"2026-12-11","fruit":"Fruta da estação em dezembro: clementinas e toranjas estão no auge, com o melhor sabor e preços mais baixos (cerca de 20% abaixo do habitual esta semana), e as peras Bartlett da nova colheita do Noroeste Pacífico já chegaram. Descascadas, as clementinas são o lanche perfeito para levar, e os gomos de toranja com um fio de mel ficam ótimos ao pequeno-almoço.","ingredients":["1 lata (15 oz) de grão-de-bico, escorrido e lavado","1 cenoura média, descascada e cortada em rodelas (para assar)","1 cenoura média, descascada e cortada em palitos (para mergulhar)","1 pepino médio, cortado em palitos","2 colheres de sopa de tahini","1 dente de alho","Sumo de meio limão","1/2 colher de chá de cominho em pó","2 colheres de sopa de azeite","Sal e pimenta-do-reino a gosto","2 colheres de sopa de água fria, se necessário"],"mealSlot":"snack","pairing":"torradinhas de pão integral com azeite e sementes de sésamo","servings":2,"sourceUrl":"https://www.tuasaude.com/en/chickpeas/","steps":"Aquece o forno a 200 °C. Tempera as rodelas de cenoura com um fio de azeite e sal e assa 20 minutos, até ficarem macias. Tritura o grão-de-bico com a cenoura assada, o tahini, o alho, o sumo de limão, o cominho e o azeite até ficar cremoso; junta a água fria aos poucos se ficar espesso. Tempera com sal e pimenta, serve numa taça com os palitos de pepino e cenoura ao lado. Tempo total: cerca de 30 minutos.","substitutions":"Se não houver tahini, usa 2 colheres de sopa de pasta de amêndoa natural. O grão-de-bico de lata pode ser substituído por 1 chávena e meia de grão-de-bico cozido em casa.","title":"Hummus de grão-de-bico com cenoura assada e cominho, com palitos de pepino e cenoura","why":"O grão-de-bico é rico em proteína vegetal (8,4 g por 100 g cozido) e fibra (5,1 g), além de ferro e zinco; a Tua Saúde recomenda 3 colheres de sopa de leguminosas por dia. A cenoura assada junta betacaroteno, que o corpo transforma em vitamina A, e o cominho dá sabor sem sal a mais."}
+{
+  "date": "2026-12-13",
+  "title": "Shakshuka de ovos com feijão preto, tomate e espinafre",
+  "mealSlot": "lunch",
+  "pairing": "torrada de pão de fermentação natural (sourdough bread) para mergulhar no molho",
+  "servings": 2,
+  "why": "O feijão preto junta fibra, proteína vegetal, ferro e folato, e a Tua Saúde indica 3 colheres de sopa de leguminosas por dia como referência; aqui a porção é mais generosa porque é o prato principal. O tomate traz vitamina C, que ajuda a absorver o ferro do feijão, e os ovos completam a proteína para um almoço que sustenta bem.",
+  "ingredients": [
+    "1 colher de sopa de azeite (olive oil)",
+    "1 cebola amarela pequena picada (yellow onion)",
+    "1 pimentão vermelho em tiras finas (red bell pepper)",
+    "2 dentes de alho picados (fresh garlic)",
+    "1 colher de chá de cominho em pó (ground cumin)",
+    "1 colher de chá de páprica fumada (smoked paprika)",
+    "1 lata de 14.5 oz de tomate em cubos, com o suco (canned diced tomatoes)",
+    "1 lata de 15 oz de feijão preto, escorrido e enxaguado (canned black beans)",
+    "2 chávenas de espinafre fresco (baby spinach)",
+    "4 ovos (eggs)",
+    "1/4 de chávena de queijo feta esfarelado (crumbled feta cheese)",
+    "2 colheres de sopa de coentros frescos picados (fresh cilantro)",
+    "Sal e pimenta-do-reino a gosto (salt and black pepper)"
+  ],
+  "steps": "Aquece o azeite numa frigideira larga com tampa, em lume médio. Refoga a cebola e o pimentão por 5 a 6 minutos, até amaciarem. Junta o alho, o cominho e a páprica e mexe por 30 segundos. Adiciona o tomate com o suco e o feijão preto, tempera com sal e pimenta e deixa ferver em lume brando por 8 minutos, até o molho engrossar um pouco. Mistura o espinafre e cozinha 1 a 2 minutos, até murchar. Com uma colher, faz 4 covinhas no molho e parte um ovo em cada uma. Tapa a frigideira e cozinha em lume baixo por 5 a 7 minutos, até as claras firmarem e as gemas ainda estarem macias. Finaliza com o feta e os coentros e serve de imediato, direto da frigideira. Tempo total: cerca de 25 minutos.",
+  "substitutions": "Sem feijão preto em lata, usa 1 chávena e meia de feijão preto cozido em casa (cooked black beans) ou feijão branco em lata (canned white beans). Sem feta, usa queijo de cabra esfarelado (crumbled goat cheese) ou deixa o queijo de fora e junta um fio extra de azeite no fim.",
+  "sourceUrl": "https://www.tuasaude.com/en/black-beans-nutrition/",
+  "fruit": "Fruta da estação em dezembro: o diospiro Fuyu (Fuyu persimmon) está no fim da época e a romã (pomegranate) continua no auge até janeiro. Come o diospiro Fuyu firme, fatiado como uma maçã, como lanche, ou espalha sementes de romã sobre iogurte; agora estão mais doces e costumam estar a melhor preço."
+}
